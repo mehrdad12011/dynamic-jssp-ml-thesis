@@ -1,0 +1,5 @@
+Thesis title: Improving Dispatching Rule Selection in the Job Shop Scheduling Problem Using Machine Learning
+Author: Mehrdad Mirzaei
+Degree: M.Sc. Computer Engineering (Software)
+Institution: Allameh Jafari Institute of Higher Education, Rafsanjan
+Year: 1405 (2026)

@@ -1,0 +1,3 @@
+policy,mean_tardiness,tardy_percentage,makespan,mean_flow_time
+RF_LOSO,21.0675,80.5,159.75,59.458333
+SPT,21.625,80.25,158.933333,59.865

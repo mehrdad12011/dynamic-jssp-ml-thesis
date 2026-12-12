@@ -1,0 +1,16 @@
+{
+  "folds": 12,
+  "total_rows": 6300,
+  "unique_test_seeds": 60,
+  "pooled_accuracy": 0.4895238095238095,
+  "pooled_balanced_accuracy": 0.4104929489526318,
+  "pooled_macro_f1": 0.41759468235157204,
+  "mean_fold_accuracy": 0.4895238095238095,
+  "std_fold_accuracy": 0.06363677592115466,
+  "mean_fold_balanced_accuracy": 0.41714893675379083,
+  "std_fold_balanced_accuracy": 0.07764986062968665,
+  "mean_fold_macro_f1": 0.395734334023566,
+  "mean_fold_majority_accuracy": 0.4187301587301588,
+  "feature_count": 57,
+  "model": "RandomForest 150 trees; class_weight=balanced_subsample; min_samples_leaf=2; random_state=1405"
+}
